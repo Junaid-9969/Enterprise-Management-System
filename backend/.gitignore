@@ -1,0 +1,45 @@
+# =============================================
+# Backend .gitignore
+# =============================================
+
+# Maven build output — never commit
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Environment and secrets — NEVER commit
+.env
+.env.local
+.env.production
+*.env
+application-prod.properties
+application-local.properties
+application-secrets.properties
+
+# Uploaded files directory
+uploads/
+upload/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.launch
+.factorypath
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Package info
+!**/src/main/**/package-info.java

@@ -1,0 +1,27 @@
+# =============================================
+# Enterprise Financial Workflow System
+# Root .gitignore
+# =============================================
+
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/settings.json
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/

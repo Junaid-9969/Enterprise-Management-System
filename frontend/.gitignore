@@ -1,0 +1,49 @@
+# =============================================
+# Frontend .gitignore
+# =============================================
+
+# Dependencies — never commit, too large
+node_modules/
+.npm
+
+# Build output — generated files
+dist/
+dist-ssr/
+build/
+
+# Environment files — NEVER commit (contains API URLs and keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+*.env
+
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# TypeScript
+*.tsbuildinfo
