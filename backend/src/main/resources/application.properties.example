@@ -1,0 +1,28 @@
+# Copy this file to application.properties and fill in your values
+
+spring.application.name=Enterprise Financial Workflow System
+
+server.port=8081
+server.servlet.context-path=/api
+
+# Database - fill in your values
+spring.datasource.url=${DATABASE_URL:jdbc:postgresql://localhost:5432/efws_db}
+spring.datasource.username=${DATABASE_USERNAME:postgres}
+spring.datasource.password=${DATABASE_PASSWORD:your_password_here}
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.open-in-view=false
+
+# JWT - use a strong random secret
+app.jwt.secret=${JWT_SECRET:change_this_to_random_32_char_string}
+app.jwt.expiration=${JWT_EXPIRATION:86400000}
+app.jwt.refresh-expiration=${JWT_REFRESH_EXPIRATION:604800000}
+
+# CORS
+app.cors.allowed-origins=${CORS_ORIGINS:http://localhost:5173}
+app.frontend-url=${FRONTEND_URL:http://localhost:5173}
+
+server.port=8081
