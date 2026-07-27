@@ -43,3 +43,6 @@ logs/
 
 # Package info
 !**/src/main/**/package-info.java
+
+# Spring Boot config with secrets - never commit
+src/main/resources/application.properties
